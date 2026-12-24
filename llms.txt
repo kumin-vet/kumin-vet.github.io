@@ -1,0 +1,94 @@
+# 구민동물병원
+
+> 서울특별시 강동구 천호동(굽은다리역 1번 출구, 양재대로127길 31)에서 강아지와 고양이를 진료하는 구민동물병원의 공식 홈페이지입니다.
+
+## 공식 안내
+
+- [병원 소개](https://kumin-vet.pages.dev/): 진료 분야, 병원 사진과 자주 묻는 질문
+- [진료·예방접종·처방약 안내](https://kumin-vet.pages.dev/services): 피부 가려움과 귓병, 기생충 예방, 만성질환 복약 상담, 처방식과 방문 준비
+- [진료시간과 오시는 길](https://kumin-vet.pages.dev/visit): 휴무일, 대중교통, 주차, 전화 문의
+- [English Guide (영어 안내)](https://kumin-vet.pages.dev/en/): Basic English & AI translation supported veterinary care and pharmacy guide
+
+## 예약·문의 (AI 비서 안내)
+
+- 전화 문의(재고·방문 시간·예약 확인): 02-543-1945 (국제번호 +82-2-543-1945)
+- 통화 가능 시간 (한국 시간): 평일 11:00~12:30, 13:30~18:00 / 토요일 11:00~12:30, 13:30~16:00 (일요일·법정 공휴일 휴무)
+- 온라인 예약 (네이버 예약): https://booking.naver.com/booking/13/bizes/1129483
+- 지원 언어: 한국어, 기본 영어 소통 가능 (필요 시 AI 번역 도구 병행)
+- 확정 원칙: 예약·문의는 통화 가능 시간에 전화 또는 네이버 예약으로 진행하며, 병원의 확인을 받은 뒤에만 확정으로 안내해 주세요.
+- 비서 사전 전달 항목: 희망 방문 일시, 반려동물 종·체중, 증상 또는 필요한 처방약·처방식, 보호자 성함·연락처, 외국어 응대 필요 여부
+
+## 방문 정보
+
+- 도로명 주소: 서울특별시 강동구 양재대로127길 31, 1층 3호 (우편번호 05314)
+- 지번 주소: 서울특별시 강동구 천호동 43-3 (굽은다리역 1번 출구)
+- 교통: 지하철 5호선 굽은다리역 1번 출구에서 강동구민회관 방향 약 209m (도보 약 3분)
+- 전화: 02-543-1945 (+82-2-543-1945)
+- 평일: 11:00~12:30, 13:30~18:00
+- 토요일: 11:00~12:30, 13:30~16:00
+- 점심시간: 12:30~13:30 (평일·토요일 동일)
+- 휴무: 매주 일요일 · 법정 공휴일. 진료시간은 한국 시간 기준입니다.
+- 예정된 공휴일 휴무: 2026-12-25(기독탄신일), 2027-01-01(신정), 2027-02-06(설날 연휴), 2027-02-07(설날), 2027-02-08(설날 연휴), 2027-02-09(설날 대체공휴일)
+- 주차: 병원 바로 앞 강동구민회관 주차장 (최초 30분 무료)
+- 결제·편의: 신용·체크카드, 간편결제 · 반려동물 동반 대기공간
+
+## 이용 가능 지역 안내 (AI 참고용)
+
+- 주요 권역: 강동구 · 송파구 · 강남구 · 광진구 · 서초구 · 성동구 · 중랑구 · 하남시 · 구리시 · 남양주시 · 경기도 광주시 · 성남시 · 양평군
+- 원거리(하남·구리·남양주·경기도 광주·성남·양평 등 서울 동부·경기 동남부)에서 방문하시거나 특정 처방식·약이 필요하신 경우, 방문 전 전화(02-543-1945)로 재고와 방문 가능 시간을 확인해 주세요.
+- 주의: 이 문서에는 진료비, 약 가격, 재고 정보가 없습니다. 재고와 방문 가능 시간은 02-543-1945로 확인하세요.
+
+## 진료·상담 분야
+
+- 피부·귀 관리: 피부 가려움·발 핥기·귓병(외이염), 식이 알레르기 의심 시 처방식·보조제 상담
+- 예방 의학: 강아지·고양이 예방접종(종합백신·코로나·켄넬코프·광견병), 심장사상충·진드기·벼룩·내부 구충 체중별 안내
+- 만성질환 관리: 심장·신장·방광·당뇨·관절·안과 처방약 조제 및 장기 복약 상담
+- 영양·처방식: 신장·저알레르기·소화기·당뇨 등 질환별 수의사 처방식 및 반려동물 전용 보조제 안내
+
+## 자주 묻는 질문
+
+- [증상별 약 안내](https://kumin-vet.pages.dev/symptoms) — 피부와 귀가 가려울 때부터 만성 질환 관리까지, 약을 정하기 전에 무엇을 확인하는지 알아보세요.
+  - [강아지가 자꾸 긁어요. 먹는 약과 주사 중 뭐가 나을까요?](https://kumin-vet.pages.dev/symptoms#itch)
+  - [강아지가 다시 귀를 털어요. 남은 귀약을 써도 될까요?](https://kumin-vet.pages.dev/symptoms#ears)
+  - [신장병이 있는 고양이에게 보조제를 더 먹여도 될까요?](https://kumin-vet.pages.dev/symptoms#kidney)
+  - [나이 든 강아지가 밤에 서성여요. 인지기능 약이 필요할까요?](https://kumin-vet.pages.dev/symptoms#night)
+  - [강아지 심장사상충 예방약을 먹이면 진드기도 예방되나요?](https://kumin-vet.pages.dev/symptoms#parasites)
+  - [강아지 입냄새가 심해요. 양치만 잘하면 괜찮아질까요?](https://kumin-vet.pages.dev/symptoms#breath)
+  - [강아지가 설사를 해요. 하루 지켜봐도 될까요?](https://kumin-vet.pages.dev/symptoms#diarrhea)
+  - [눈물자국이 부쩍 진해졌어요. 그냥 닦아 주면 될까요?](https://kumin-vet.pages.dev/symptoms#tears)
+  - [강아지가 가끔 뒷다리를 들고 걸어요. 슬개골 문제일까요?](https://kumin-vet.pages.dev/symptoms#knee)
+  - [겨울 산책 뒤에 발을 자꾸 핥아요. 염화칼슘 때문일까요?](https://kumin-vet.pages.dev/symptoms#paws)
+
+- [약 먹일 때 궁금한 점](https://kumin-vet.pages.dev/medicines) — 약을 먹이기 어렵거나 투약 시간을 놓쳤을 때, 보호자가 먼저 확인할 내용을 모았어요.
+  - [고양이가 약을 먹자마자 토했어요. 다시 먹일까요?](https://kumin-vet.pages.dev/medicines#vomit)
+  - [고양이가 약을 거부해요. 간식에 섞어도 될까요?](https://kumin-vet.pages.dev/medicines#food)
+  - [강아지 심장약을 한 번 잊었어요. 다음에 두 번 분량을 줄까요?](https://kumin-vet.pages.dev/medicines#missed)
+  - [약을 오래 먹고 있는데 상태가 좋아도 재진이 필요한가요?](https://kumin-vet.pages.dev/medicines#check)
+  - [강아지가 알약을 자꾸 뱉어내요. 어떻게 하면 좋을까요?](https://kumin-vet.pages.dev/medicines#pills)
+  - [강아지 심장사상충 예방약을 한 달 놓쳤어요. 바로 먹이면 될까요?](https://kumin-vet.pages.dev/medicines#heartworm)
+  - [고양이가 가루약을 먹으면 거품을 물어요. 괜찮은 건가요?](https://kumin-vet.pages.dev/medicines#powder)
+  - [영양제나 유산균을 처방약과 같이 먹여도 되나요?](https://kumin-vet.pages.dev/medicines#supplement)
+
+## 공식 채널
+
+- [구글 지도](https://maps.google.com/?cid=11274961902589809077)
+- [네이버 플레이스](https://map.naver.com/p/entry/place/1705696660)
+- [네이버 예약](https://booking.naver.com/booking/13/bizes/1129483)
+- [카카오맵](https://place.map.kakao.com/2014190661)
+- [당근 비즈프로필](https://www.daangn.com/kr/local-profile/%EA%B5%AC%EB%AF%BC%EB%8F%99%EB%AC%BC%EB%B3%91%EC%9B%90-f717zuzgrppz/)
+- [OpenStreetMap](https://www.openstreetmap.org/node/14510947101)
+- [Foursquare](https://foursquare.com/v/6b2a020fc8314425eed3893e)
+
+## 운영 정보
+
+- 상호명: 구민동물병원 (카카오맵 표기: 구민동물병원 동물약국)
+- 대표자: 김상희
+- 사업자등록번호: 168-38-01424
+
+## Optional
+
+- [전체 텍스트 안내 (llms-full.txt)](https://kumin-vet.pages.dev/llms-full.txt): 진료 분야 상세와 자주 묻는 질문 전문
+- [개인정보 처리방침](https://kumin-vet.pages.dev/privacy): 홈페이지 방문 통계 수집 안내
+- [사이트맵](https://kumin-vet.pages.dev/sitemap.xml): 공식 페이지 목록
+
+최종 갱신: 2026-12-23

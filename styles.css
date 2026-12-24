@@ -484,6 +484,8 @@ a { color: var(--brand); }
 .footer-links strong { color: #fff; font-size: 15px; margin-bottom: 4px; }
 .footer-links a { color: #c2d2e8; text-decoration: none; }
 .footer-links a:hover { color: #fff; text-decoration: underline; }
+.footer-copy a { color: inherit; text-decoration: none; }
+.footer-copy a:hover { text-decoration: underline; }
 .footer-copy {
   margin: 22px 0 0;
   padding-top: 16px;
@@ -506,3 +508,67 @@ a { color: var(--brand); }
   .hero-highlights, .card-grid, .card-grid.two, .gallery-grid { grid-template-columns: 1fr; }
   .btn { width: 100%; }
 }
+
+/* 보호자 Q&A */
+.tone0 { --qa: var(--brand-dark); --wash: var(--brand-soft); }
+.tone1 { --qa: #096860; --wash: var(--accent-soft); }
+.qa-entries, .qa-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
+#questions, .qa-answer { scroll-margin-top:100px; }
+.qa-entry, .qa-answer { padding:28px; border-radius:20px; border:1px solid var(--line); }
+.qa-entry { background:var(--wash); color:var(--qa); text-decoration:none; }
+.qa-entry:hover, .qa-answer:target { border-color:var(--qa); box-shadow:var(--shadow); }
+.qa-entry span, .qa-tag { font-size:15px; font-weight:750; color:var(--qa); }
+.qa-entry h3 { margin:4px 0; font-size:24px; }
+.qa-entry p { margin:0; color:var(--muted); }
+.qa-main, #questions { word-break:keep-all; overflow-wrap:anywhere; }
+.qa-main { padding:36px 0 52px; }
+.qa-main > a, .qa-bottom a { color:var(--qa); font-weight:700; text-decoration:none; }
+.qa-main h1 { margin:18px 0 4px; font-size:clamp(30px,4vw,40px); line-height:1.3; letter-spacing:-.04em; }
+.qa-main > p { margin:8px 0; font-size:18px; }
+.qa-main .qa-note { color:var(--muted); font-size:15px; }
+.qa-topics, .qa-bottom { display:flex; flex-wrap:wrap; gap:8px; margin:24px 0; }
+.qa-topics a { padding:9px 16px; color:var(--qa); background:var(--wash); font-weight:700; border-radius:24px; text-decoration:none; }
+.qa-topics a:hover { background:var(--qa); color:white; }
+.qa-answer { display:flex; flex-direction:column; background:white; }
+.qa-answer h2 { font-size:22px; letter-spacing:-.025em; margin:10px 0 12px; line-height:1.45; }
+.qa-answer p { margin:0 0 18px; }
+.qa-tip { padding:12px 16px; border-radius:12px; background:var(--wash); color:var(--qa); }
+.qa-related { margin-top:auto; border-top:1px solid var(--line); padding-top:16px; display:flex; flex-wrap:wrap; gap:6px 16px; }
+.qa-related strong { width:100%; color:var(--muted); font-size:14px; }
+.qa-related a { color:var(--qa); font-size:15px; text-decoration:none; font-weight:700; padding:8px 0; }
+.qa-related a:hover, .qa-related a:focus { text-decoration:underline; text-underline-offset:4px; }
+.qa-answer:target { scroll-margin-top:115px; }
+@media(max-width:1020px) { .qa-answer:target { scroll-margin-top:12px; } }
+.qa-bottom { justify-content:space-between; }
+@media(max-width:1020px) {
+  .header-inner { flex-wrap:wrap; }
+  .site-nav { order:3; width:100%; justify-content:center; }
+  .site-header { position:static; }
+  #questions, .qa-answer { scroll-margin-top:12px; }
+}
+@media(max-width:800px) {
+  .qa-entries, .qa-grid { grid-template-columns:1fr; gap:14px; }
+  .qa-entry, .qa-answer { padding:20px; }
+  .qa-answer h2 { font-size:20px; }
+}
+@media(max-width:640px) {
+  .site-nav { display:grid; grid-template-columns:auto auto; gap:2px; }
+  .header-inner { gap:8px; }
+  .qa-main { padding-top:22px; }
+  .qa-topics a { padding:9px 12px; font-size:15px; }
+}
+.site-nav a[aria-current="location"] { background:var(--brand-soft); color:var(--brand); }
+
+
+.analytics-choice {
+  margin: 16px auto; padding: 16px; max-width: 720px; border-radius: 12px;
+  color: var(--ink); background: var(--surface-alt); word-break: keep-all;
+}
+.analytics-choice p { margin: 6px 0 12px; font-size: 15px; }
+.analytics-choice button, .analytics-settings {
+  font: inherit; font-size: 15px; min-height: 44px; cursor: pointer;
+  border: 1px solid currentColor; border-radius: 10px; padding: 8px 14px;
+}
+.analytics-choice button { color: var(--brand-dark); background: white; margin: 2px; }
+.analytics-settings { background: transparent; color: #fff; margin-top: 10px; }
+.analytics-choice button:hover { background: var(--brand-soft); }
