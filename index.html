@@ -536,7 +536,7 @@
         "name": "구민동물병원 | 강동구 굽은다리역 동물병원 · 진료 · 예방접종 · 처방약 조제",
         "description": "서울 강동구 굽은다리역 1번 출구 구민동물병원입니다. 수의사가 직접 진료와 예방접종, 피부·심장·신장·관절 관리 및 처방약·예방약 상담을 진행합니다. 전화 02-543-1945",
         "inLanguage": "ko-KR",
-        "dateModified": "2026-12-23",
+        "dateModified": "2026-12-24",
         "isPartOf": {
           "@id": "https://kumin-vet.pages.dev/#website"
         },
@@ -595,7 +595,7 @@
   }
   </script>
   <!--@jsonld:end-->
-  <link rel="stylesheet" href="styles.css?v=20261217b" />
+  <link rel="stylesheet" href="styles.css?v=20261224a" />
   <!-- Google 태그: 광고 효과(전화·길찾기 클릭) 측정용 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18616843772"></script>
   <script>
@@ -605,7 +605,7 @@
     gtag('config', 'AW-18616843772');
   </script>
 </head>
-<body>
+<body class="home">
   <div class="legacy-notice" role="note" style="background:#fff3cd;color:#222;border-bottom:3px solid #e0a800;padding:16px;text-align:center;font-size:18px;line-height:1.6;word-break:keep-all">
     <strong>구민동물병원 공식 홈페이지가 새 주소로 이전했습니다.</strong><br>
     잠시 후 자동으로 이동합니다. 이동하지 않으면 <a href="https://kumin-vet.pages.dev/" style="font-weight:700;text-decoration:underline">여기를 눌러 주세요</a>
@@ -631,33 +631,78 @@
   </header>
 
   <main>
-    <section class="hero">
-      <div class="container">
-        <div class="hero-grid">
-          <div>
-            <p class="eyebrow">서울 강동구 굽은다리역 · 수의사 직접 진료·상담</p>
-            <h1>반려동물의 상태와 복용 약을<br />수의사가 꼼꼼히 살핍니다</h1>
-            <p class="lead">구민동물병원은 강아지·고양이의 기본 진료와 예방접종부터 피부·심장·신장·관절 등 오래 관리해야 하는 질환의 처방약 조제와 예방약 상담까지 보호자 눈높이에서 차분히 안내해 드립니다.</p>
-            <ul class="hero-highlights">
-              <li>평일 11:00 ~ 18:00<span>점심시간 12:30 ~ 13:30</span></li>
-              <li>토요일 11:00 ~ 16:00<span>일요일 · 공휴일 휴무</span></li>
-              <li>굽은다리역 1번 출구 209m<span>강동구민회관 바로 앞 1층</span></li>
-              <li>강동구민회관 주차 가능<span>최초 30분 무료 주차</span></li>
-            </ul>
-            <div class="cta-row">
-              <a class="btn primary" href="tel:+8225431945">전화 상담 02-543-1945</a>
-              <a class="btn" href="https://booking.naver.com/booking/13/bizes/1129483" rel="noopener noreferrer" target="_blank">네이버 예약하기</a>
-              <a class="btn" href="services">진료·처방약 안내 보기</a>
-              <a class="btn" href="visit">진료시간·오시는 길</a>
-            </div>
-          </div>
-          <figure class="hero-media">
-            <img src="images/clinic-exterior.jpg" alt="서울 강동구 구민동물병원 1층 외관과 간판" width="996" height="747" fetchpriority="high" />
-            <figcaption>서울 강동구 양재대로127길 31, 1층 3호 구민동물병원 외관</figcaption>
-          </figure>
+    <section class="hero2" aria-labelledby="hero-heading">
+      <img class="hero2-photo" src="images/clinic-exterior.jpg" alt="서울 강동구 구민동물병원 1층 외관과 간판" width="996" height="747" fetchpriority="high" />
+      <div class="hero2-copy">
+        <p class="hero2-eyebrow">서울 강동구 · 굽은다리역 1번 출구</p>
+        <h1 id="hero-heading">우리 아이 걱정,<br />편하게 물어보세요</h1>
+        <p class="hero2-lead">진료부터 처방약 조제까지, 수의사가 직접 상담합니다.</p>
+        <div class="hero2-cta">
+          <a class="pill solid" href="tel:+8225431945">전화 상담 02-543-1945</a>
+          <a class="pill" href="https://map.naver.com/p/entry/place/1705696660" rel="noopener noreferrer" target="_blank">길찾기</a>
+          <a class="pill" href="https://booking.naver.com/booking/13/bizes/1129483" rel="noopener noreferrer" target="_blank">네이버 예약</a>
         </div>
       </div>
     </section>
+
+    <ul class="facts">
+      <li><strong>평일 11:00~18:00</strong>점심 12:30~13:30</li>
+      <li><strong>토요일 11:00~16:00</strong>일요일·공휴일 휴무</li>
+      <li><strong>굽은다리역 209m</strong>강동구민회관 앞 1층</li>
+      <li><strong>구민회관 주차장</strong>최초 30분 무료</li>
+    </ul>
+
+    <!--@concerns:start-->
+    <section class="concerns" aria-labelledby="concern-heading">
+      <div class="container">
+        <h2 id="concern-heading">어떤 증상이 있나요?</h2>
+        <p class="concerns-sub">누르면 확인할 점을 바로 볼 수 있어요.</p>
+        <div class="concern-grid">
+          <details class="concern" name="concern" data-concern="itch">
+            <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20c3-6 3-10 2-15M11 20c3-6 3-10 2-15M17 20c3-6 3-10 2-15"/></svg><span>자꾸 긁어요</span><small>피부·가려움</small></summary>
+            <div class="concern-answer">
+              <p class="concern-q">강아지가 자꾸 긁어요. 먹는 약과 주사 중 뭐가 나을까요?</p>
+              <p>먼저 가려움의 원인을 확인해야 해요. 아토피 피부염에는 가려움을 줄이는 먹는 약과 주사가 있어요. 피부에 감염이 함께 생겼다면 그에 맞는 치료도 필요해요.</p>
+              <p>어느 쪽이 더 잘 맞는지는 이전 치료 때 가려움이 얼마나 줄었는지, 집에서 약을 꾸준히 먹일 수 있는지에 따라서도 달라져요.</p>
+              <p>긁는 부위와 시간을 적어 두세요. 예전에 쓴 약의 이름이나 약 봉투 사진도 도움이 돼요.</p>
+              <p class="concern-actions"><a class="pill solid" href="tel:+8225431945">전화로 물어보기</a><a class="pill line" href="symptoms#itch">관련 질문 더 보기</a></p>
+            </div>
+          </details>
+          <details class="concern" name="concern" data-concern="diarrhea">
+            <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/></svg><span>설사를 해요</span><small>소화기</small></summary>
+            <div class="concern-answer">
+              <p class="concern-q">강아지가 설사를 해요. 하루 지켜봐도 될까요?</p>
+              <p>기운이 있고 잘 먹으며 다른 증상이 없는 성견이라면 짧게 지켜볼 수 있지만, 모든 경우에 그런 건 아니에요. 설사가 하루를 넘겨 이어지면 진료를 받으세요.</p>
+              <p>피가 섞인 변이나 검고 끈적한 변을 보거나, 설사가 걷잡을 수 없이 심하거나, 잇몸이나 혀가 하얗거나 푸르게 보이면 기다리지 말고 바로 진료 가능한 병원으로 가세요. 구토를 함께 하거나, 밥을 안 먹거나, 축 처질 때도 서둘러 진료를 받으세요. 어린 강아지는 이런 증상이 하나라도 있으면 바로 병원에 가야 해요.</p>
+              <p>설사를 시작한 때와 횟수, 새로 먹은 음식이 있는지 적어 두세요. 변을 찍은 사진도 도움이 되고, 가능하면 최근 변을 가져오면 검사에 쓸 수 있어요.</p>
+              <p class="concern-actions"><a class="pill solid" href="tel:+8225431945">전화로 물어보기</a><a class="pill line" href="symptoms#diarrhea">관련 질문 더 보기</a></p>
+            </div>
+          </details>
+          <details class="concern" name="concern" data-concern="knee">
+            <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="11" r="2"/><circle cx="9" cy="6" r="2"/><circle cx="15" cy="6" r="2"/><circle cx="19" cy="11" r="2"/><path d="M12 11c3 0 6 4 5 7s-3 1-5 1-4 2-5-1 2-7 5-7z"/></svg><span>다리를 들고 걸어요</span><small>관절·슬개골</small></summary>
+            <div class="concern-answer">
+              <p class="concern-q">강아지가 가끔 뒷다리를 들고 걸어요. 슬개골 문제일까요?</p>
+              <p>슬개골 탈구일 수 있지만 걸음걸이만으로는 알 수 없어요. 몇 걸음 뒷다리를 들고 깡충거리다가 다시 멀쩡히 걷는 모습은 슬개골 탈구에서 흔히 보여요.</p>
+              <p>진료 때는 다리와 무릎을 직접 검사해 정도를 살피고, 필요하면 방사선 촬영으로 함께 있는 다른 뼈나 관절 문제도 확인해요. 슬개골 탈구는 진행하면서 더 쉽게, 더 자주 빠질 수 있고, 반복되면 관절염이나 다른 무릎 문제로 이어질 수 있어요.</p>
+              <p>갑자기 심하게 절거나 다리를 전혀 딛지 못하면 바로 진료 가능한 병원으로 가세요. 절뚝거림이 하루 넘게 이어질 때도 진료를 받으세요. 평소 증상이 잠깐 지나간다면 걷는 모습을 영상으로 찍어 보여 주세요.</p>
+              <p class="concern-actions"><a class="pill solid" href="tel:+8225431945">전화로 물어보기</a><a class="pill line" href="symptoms#knee">관련 질문 더 보기</a></p>
+            </div>
+          </details>
+          <details class="concern" name="concern" data-concern="pills">
+            <summary><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="9" width="18" height="7" rx="3.5" transform="rotate(-35 12 12.5)"/><path d="M10 9.5l4 5.5"/></svg><span>알약을 뱉어요</span><small>약 먹이기</small></summary>
+            <div class="concern-answer">
+              <p class="concern-q">강아지가 알약을 자꾸 뱉어내요. 어떻게 하면 좋을까요?</p>
+              <p>약을 먹인 뒤에는 강아지가 알약을 삼켰는지 잠시 지켜보세요. 간식만 삼키고 알약은 나중에 바닥에 뱉는 경우도 있어요.</p>
+              <p>얼마나 먹었는지 확실하지 않다면 임의로 더 먹이지 말고 처방한 병원에 문의하세요. 알약 중에는 통째로 먹어야 하는 약도 있어요. 잘게 부수거나 쪼개기 전에 수의사에게 확인해 주세요.</p>
+              <p>알약을 통째로 뱉는지, 씹다가 일부만 뱉는지 알려 주세요. 계속 먹이기 어렵다면 같은 약을 물약 등 다른 형태로 받을 수 있는지도 물어보세요.</p>
+              <p class="concern-actions"><a class="pill solid" href="tel:+8225431945">전화로 물어보기</a><a class="pill line" href="medicines#pills">관련 질문 더 보기</a></p>
+            </div>
+          </details>
+        </div>
+        <p class="concerns-note">일반적인 건강 정보입니다. 약을 시작하거나 바꾸기 전에는 담당 수의사와 상의해 주세요.</p>
+      </div>
+    </section>
+    <!--@concerns:end-->
 
     <section class="section" aria-labelledby="services-heading">
       <div class="container">
@@ -665,6 +710,7 @@
           <div class="section-head">
             <div>
               <h2 id="services-heading">주요 진료 및 상담 분야</h2>
+              <p class="intro-long">구민동물병원은 강아지·고양이의 기본 진료와 예방접종부터 피부·심장·신장·관절 등 오래 관리해야 하는 질환의 처방약 조제와 예방약 상담까지 보호자 눈높이에서 차분히 안내해 드립니다.</p>
               <p>반려동물의 나이, 체중, 기존 병력과 현재 복용 중인 약을 함께 확인한 뒤 꼭 필요한 진료와 약을 안내합니다.</p>
             </div>
             <a class="section-more" href="services">분야별 자세히 보기 →</a>
@@ -858,6 +904,10 @@
       <p class="footer-copy">© 구민동물병원. All rights reserved. · <a href="privacy">개인정보 처리방침</a></p>
     </div>
   </footer>
-  <script src="site.js?v=20261217c"></script>
+  <div class="call-bar">
+    <a href="tel:+8225431945">전화하기</a>
+    <a href="https://map.naver.com/p/entry/place/1705696660" rel="noopener noreferrer" target="_blank">길찾기</a>
+  </div>
+  <script src="site.js?v=20261224a"></script>
 </body>
 </html>

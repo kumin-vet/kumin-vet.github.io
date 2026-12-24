@@ -93,6 +93,12 @@
     if (/^tel:/i.test(href)) track('call_click');
     else if (/^https:\/\/map\.naver\.com\//.test(href)) track('map_click');
   }, true);
+  // 첫 화면의 증상 안내를 펼친 횟수(어떤 항목인지만).
+  document.addEventListener('toggle', function (event) {
+    var item = event.target;
+    var id = item && item.open && item.getAttribute && item.getAttribute('data-concern');
+    if (id && /^[a-z]+$/.test(id)) track('concern_' + id);
+  }, true);
   // 전화번호를 복사했는지만 기록한다(복사한 내용은 기록하지 않는다).
   document.addEventListener('copy', function () {
     try {

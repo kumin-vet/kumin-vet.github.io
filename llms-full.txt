@@ -271,4 +271,4 @@
 - OpenStreetMap: https://www.openstreetmap.org/node/14510947101
 - Foursquare: https://foursquare.com/v/6b2a020fc8314425eed3893e
 
-최종 갱신: 2026-12-23
+최종 갱신: 2026-12-24

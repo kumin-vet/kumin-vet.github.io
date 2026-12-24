@@ -91,4 +91,4 @@
 - [개인정보 처리방침](https://kumin-vet.pages.dev/privacy): 홈페이지 방문 통계 수집 안내
 - [사이트맵](https://kumin-vet.pages.dev/sitemap.xml): 공식 페이지 목록
 
-최종 갱신: 2026-12-23
+최종 갱신: 2026-12-24
